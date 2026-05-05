@@ -1,0 +1,121 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\maaa7\\OneDrive\\Documents\\Solution\\solution19\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0A95BD79-EBA1-4295-A69A-7C82DABF85EB}|project01\\project01.csproj|c:\\users\\maaa7\\onedrive\\documents\\solution\\solution19\\project01\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0A95BD79-EBA1-4295-A69A-7C82DABF85EB}|project01\\project01.csproj|solutionrelative:project01\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A95BD79-EBA1-4295-A69A-7C82DABF85EB}|project01\\project01.csproj|c:\\users\\maaa7\\onedrive\\documents\\solution\\solution19\\project01\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A95BD79-EBA1-4295-A69A-7C82DABF85EB}|project01\\project01.csproj|solutionrelative:project01\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A95BD79-EBA1-4295-A69A-7C82DABF85EB}|project01\\project01.csproj|c:\\users\\maaa7\\onedrive\\documents\\solution\\solution19\\project01\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A95BD79-EBA1-4295-A69A-7C82DABF85EB}|project01\\project01.csproj|solutionrelative:project01\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A95BD79-EBA1-4295-A69A-7C82DABF85EB}|project01\\project01.csproj|c:\\users\\maaa7\\onedrive\\documents\\solution\\solution19\\project01\\watchsession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A95BD79-EBA1-4295-A69A-7C82DABF85EB}|project01\\project01.csproj|solutionrelative:project01\\watchsession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A95BD79-EBA1-4295-A69A-7C82DABF85EB}|project01\\project01.csproj|c:\\users\\maaa7\\onedrive\\documents\\solution\\solution19\\project01\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A95BD79-EBA1-4295-A69A-7C82DABF85EB}|project01\\project01.csproj|solutionrelative:project01\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A95BD79-EBA1-4295-A69A-7C82DABF85EB}|project01\\project01.csproj|c:\\users\\maaa7\\onedrive\\documents\\solution\\solution19\\project01\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A95BD79-EBA1-4295-A69A-7C82DABF85EB}|project01\\project01.csproj|solutionrelative:project01\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\maaa7\\OneDrive\\Documents\\Solution\\solution19\\project01\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "project01\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\maaa7\\OneDrive\\Documents\\Solution\\solution19\\project01\\Form1.Designer.cs",
+              "RelativeToolTip": "project01\\Form1.Designer.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAAADEAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T11:43:56.131Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\maaa7\\OneDrive\\Documents\\Solution\\solution19\\project01\\User.cs",
+              "RelativeDocumentMoniker": "project01\\User.cs",
+              "ToolTip": "C:\\Users\\maaa7\\OneDrive\\Documents\\Solution\\solution19\\project01\\User.cs",
+              "RelativeToolTip": "project01\\User.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAwC0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T10:36:23.266Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Movie.cs",
+              "DocumentMoniker": "C:\\Users\\maaa7\\OneDrive\\Documents\\Solution\\solution19\\project01\\Movie.cs",
+              "RelativeDocumentMoniker": "project01\\Movie.cs",
+              "ToolTip": "C:\\Users\\maaa7\\OneDrive\\Documents\\Solution\\solution19\\project01\\Movie.cs",
+              "RelativeToolTip": "project01\\Movie.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T10:35:45.012Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\maaa7\\OneDrive\\Documents\\Solution\\solution19\\project01\\Form1.cs",
+              "RelativeDocumentMoniker": "project01\\Form1.cs",
+              "ToolTip": "C:\\Users\\maaa7\\OneDrive\\Documents\\Solution\\solution19\\project01\\Form1.cs",
+              "RelativeToolTip": "project01\\Form1.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAQwDkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T10:20:19.88Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\maaa7\\OneDrive\\Documents\\Solution\\solution19\\project01\\Form1.cs",
+              "RelativeDocumentMoniker": "project01\\Form1.cs",
+              "ToolTip": "C:\\Users\\maaa7\\OneDrive\\Documents\\Solution\\solution19\\project01\\Form1.cs [Design]",
+              "RelativeToolTip": "project01\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T10:16:54.588Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WatchSession.cs",
+              "DocumentMoniker": "C:\\Users\\maaa7\\OneDrive\\Documents\\Solution\\solution19\\project01\\WatchSession.cs",
+              "RelativeDocumentMoniker": "project01\\WatchSession.cs",
+              "ToolTip": "C:\\Users\\maaa7\\OneDrive\\Documents\\Solution\\solution19\\project01\\WatchSession.cs",
+              "RelativeToolTip": "project01\\WatchSession.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T10:36:52.126Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
